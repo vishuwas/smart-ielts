@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Introduction to IELTS",
+    "videoUrl": "https://example.com/lesson1.mp4",
+    "description": "Understand the basics of IELTS, test structure, and scoring."
+  },
+  {
+    "id": 2,
+    "title": "Listening Skills",
+    "videoUrl": "https://example.com/lesson2.mp4",
+    "description": "Tips and techniques to improve your IELTS listening section."
+  },
+  {
+    "id": 3,
+    "title": "Reading Practice",
+    "videoUrl": "https://example.com/lesson3.mp4",
+    "description": "Practice techniques for reading comprehension and speed."
+  },
+  {
+    "id": 4,
+    "title": "Writing Task 1",
+    "videoUrl": "https://example.com/lesson4.mp4",
+    "description": "How to describe graphs, tables, and charts effectively."
+  },
+  {
+    "id": 5,
+    "title": "Speaking Strategies",
+    "videoUrl": "https://example.com/lesson5.mp4",
+    "description": "Practice speaking fluently and confidently."
+  }
+]
